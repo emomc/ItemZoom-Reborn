@@ -1,0 +1,27 @@
+{
+  "_comment": "按键绑定",
+  "key.categories.itemzoom.keybinds": "物品缩放",
+  "key.itemzoom.toggle": "切换物品缩放",
+  "key.itemzoom.hold": "按住显示",
+  "key.itemzoom.zoom.in": "放大",
+  "key.itemzoom.zoom.out": "缩小",
+
+  "_comment_config": "配置",
+  "config.itemzoom.title": "%MODNAME 配置",
+  "config.itemzoom.toggle.enabled": "启用物品缩放",
+  "config.itemzoom.toggle.enabled.comment": "若为 false，物品缩放将被禁用。",
+  "config.itemzoom.zoom.amount": "缩放大小",
+  "config.itemzoom.zoom.amount.comment": "数值越小，物品显示越小。",
+  "config.itemzoom.jei.only": "仅 JEI 覆盖层",
+  "config.itemzoom.jei.only.comment": "仅缩放 JEI 配方列表和收藏列表覆盖层中的物品。",
+  "config.itemzoom.crisp.scaling": "清晰像素缩放",
+  "config.itemzoom.crisp.scaling.comment": "使用整数倍缩放并对齐像素，减少放大后的模糊。",
+  "config.itemzoom.show.help.text": "显示帮助文本",
+  "config.itemzoom.show.help.text.comment": "在缩放物品下方显示模组名称和切换热键。",
+  "config.itemzoom.show.damage.bar": "显示耐久条",
+  "config.itemzoom.show.damage.bar.comment": "缩放时显示物品耐久条。",
+  "config.itemzoom.show.stack.size": "显示堆叠数量",
+  "config.itemzoom.show.stack.size.comment": "缩放时显示物品堆叠数量。",
+  "config.itemzoom.show.cooldown": "显示冷却",
+  "config.itemzoom.show.cooldown.comment": "缩放时显示物品冷却动画。"
+}

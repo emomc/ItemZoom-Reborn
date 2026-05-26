@@ -1,0 +1,27 @@
+{
+  "_comment": "Key Bindings",
+  "key.categories.itemzoom.keybinds": "Item Zoom",
+  "key.itemzoom.toggle": "Wlacz/wylacz Item Zoom",
+  "key.itemzoom.hold": "Przytrzymaj, aby wyswietlic",
+  "key.itemzoom.zoom.in": "Powieksz",
+  "key.itemzoom.zoom.out": "Pomniejsz",
+
+  "_comment_config": "Config",
+  "config.itemzoom.title": "Konfiguracja moda %MODNAME",
+  "config.itemzoom.toggle.enabled": "Item Zoom wlaczony",
+  "config.itemzoom.toggle.enabled.comment": "Jesli ustawione na false, Item Zoom bedzie wylaczony.",
+  "config.itemzoom.zoom.amount": "Wartosc powiekszenia",
+  "config.itemzoom.zoom.amount.comment": "Ustawienie nizszej wartosci spowoduje zmniejszenie powiekszenia przedmiotu.",
+  "config.itemzoom.jei.only": "Jedynie nakladki JEI",
+  "config.itemzoom.jei.only.comment": "Powiekszanie przedmiotow jedynie z nakladki listy skladnikow oraz listy zakladek JEI.",
+  "config.itemzoom.crisp.scaling": "Ostre skalowanie pikseli",
+  "config.itemzoom.crisp.scaling.comment": "Uzywa calkowitych poziomow zoomu i pozycji wyrownanej do pikseli, aby zmniejszyc rozmycie.",
+  "config.itemzoom.show.help.text": "Wyswietlanie tekstu pomocy",
+  "config.itemzoom.show.help.text.comment": "Wyswietlanie ponizej powiekszonego przedmiotu nazwy Item Zoom oraz klawisza przypisanego do wlaczania lub wylaczania tego moda.",
+  "config.itemzoom.show.damage.bar": "Wyswietlanie paska wytrzymalosci",
+  "config.itemzoom.show.damage.bar.comment": "Wyswietlanie paska wytrzymalosci przedmiotu przy jego powiekszeniu.",
+  "config.itemzoom.show.stack.size": "Wyswietlanie rozmiaru stacka",
+  "config.itemzoom.show.stack.size.comment": "Wyswietlanie rozmiaru stacka przedmiotu przy jego powiekszeniu.",
+  "config.itemzoom.show.cooldown": "Wyswietlanie cooldownu",
+  "config.itemzoom.show.cooldown.comment": "Wyswietlanie animacji odnawiania sie przedmiotu przy jego powiekszeniu."
+}
